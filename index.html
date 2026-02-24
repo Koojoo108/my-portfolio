@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio - Showcasing projects, certificates, and experience">
+    <title>Portfolio | Home</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#home" class="logo">Portfolio.</a>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12h18M3 6h18M3 18h18"/>
+                </svg>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content animate">
+                <h1>Hello, I'm Alex Morgan</h1>
+                <p>Full-stack Developer & UI/UX Designer crafting digital experiences that combine beautiful design with powerful functionality.</p>
+                <div>
+                    <a href="#projects" class="btn">View My Work</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image animate">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=800&fit=crop" alt="Professional Photo" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <p class="section-subtitle">Passionate about creating impactful digital solutions</p>
+            
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=800&fit=crop" alt="Working">
+                </div>
+                <div class="about-content">
+                    <h3>My Story</h3>
+                    <p>With over 5 years of experience in web development and design, I specialize in creating responsive, user-centric applications that solve real-world problems. My journey began with a curiosity for how things work on the web, which evolved into a career building digital products.</p>
+                    <p>I believe in clean code, intuitive design, and continuous learning. When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or mentoring aspiring developers.</p>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <h4>⚡ Frontend</h4>
+                            <p>React, Vue.js, TypeScript, Tailwind CSS, Next.js</p>
+                        </div>
+                        <div class="skill-card">
+                            <h4>⚙️ Backend</h4>
+                            <p>Node.js, Python, PostgreSQL, MongoDB, GraphQL</p>
+                        </div>
+                        <div class="skill-card">
+                            <h4>🎨 Design</h4>
+                            <p>Figma, Adobe XD, UI/UX, Prototyping, Animation</p>
+                        </div>
+                        <div class="skill-card">
+                            <h4>🚀 DevOps</h4>
+                            <p>Docker, AWS, CI/CD, Linux, Git, Agile</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" style="background: var(--bg-alt);">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">A selection of my recent work</p>
+            
+            <div class="projects-grid">
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop" alt="E-Commerce Platform" class="project-image">
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>A full-featured online shopping platform with real-time inventory, payment processing, and admin dashboard.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Stripe</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">Live Demo →</a>
+                            <a href="#">View Code →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop" alt="Analytics Dashboard" class="project-image">
+                    <div class="project-content">
+                        <h3>Analytics Dashboard</h3>
+                        <p>Real-time data visualization dashboard for business intelligence with customizable widgets and reports.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">D3.js</span>
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">Live Demo →</a>
+                            <a href="#">View Code →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800&h=500&fit=crop" alt="Mobile Banking App" class="project-image">
+                    <div class="project-content">
+                        <h3>Mobile Banking App</h3>
+                        <p>Secure mobile banking application with biometric authentication, transaction history, and budget tracking.</p>
+                        <div class="tech-stack">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Plaid API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#">App Store →</a>
+                            <a href="#">Case Study →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-subtitle">Professional credentials and achievements</p>
+            
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="certificate-icon">🏆</div>
+                    <h3>AWS Solutions Architect</h3>
+                    <p class="issuer">Amazon Web Services</p>
+                    <p class="date">Issued: Dec 2023</p>
+                    <p>Professional level certification validating expertise in designing distributed systems on AWS.</p>
+                    <div class="cert-actions">
+                        <a href="#" class="btn-preview">Preview</a>
+                        <a href="#" class="btn-download">Download PDF</a>
+                    </div>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-icon">🎓</div>
+                    <h3>Google UX Design Certificate</h3>
+                    <p class="issuer">Google</p>
+                    <p class="date">Issued: Aug 2023</p>
+                    <p>Comprehensive program covering UX research, wireframing, prototyping, and testing.</p>
+                    <div class="cert-actions">
+                        <a href="#" class="btn-preview">Preview</a>
+                        <a href="#" class="btn-download">Download PDF</a>
+                    </div>
+                </div>
+
+                <div class="certificate-card">
+                    <div class="certificate-icon">⚛️</div>
+                    <h3>Meta Frontend Developer</h3>
+                    <p class="issuer">Meta (Facebook)</p>
+                    <p class="date">Issued: Mar 2023</p>
+                    <p>Advanced React patterns, state management, and modern frontend development practices.</p>
+                    <div class="cert-actions">
+                        <a href="#" class="btn-preview">Preview</a>
+                        <a href="#" class="btn-download">Download PDF</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CV Section -->
+    <section id="cv" class="cv-section">
+        <div class="container">
+            <h2 class="section-title">Curriculum Vitae</h2>
+            <p class="section-subtitle">Download my full resume</p>
+            
+            <div class="cv-container">
+                <div class="cv-preview">
+                    <span>CV Preview (PDF)</span>
+                </div>
+                <a href="#" class="btn" download>
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 0.5rem;">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>
+                    </svg>
+                    Download CV (PDF)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events">
+        <div class="container">
+            <h2 class="section-title">Events & Talks</h2>
+            <p class="section-subtitle">Conferences, workshops, and meetups</p>
+            
+            <div class="events-timeline">
+                <div class="event-item">
+                    <div class="event-content">
+                        <span class="event-status status-upcoming">UPCOMING</span>
+                        <h3>React Summit 2024</h3>
+                        <p>Speaking about "Advanced React Patterns for Enterprise Applications"</p>
+                    </div>
+                    <div class="event-dot"></div>
+                    <div class="event-date">June 15, 2024<br>New York, USA</div>
+                </div>
+
+                <div class="event-item">
+                    <div class="event-content">
+                        <span class="event-status status-past">PAST</span>
+                        <h3>Tech Conference 2024</h3>
+                        <p>Workshop: "Building Accessible Web Applications"</p>
+                    </div>
+                    <div class="event-dot"></div>
+                    <div class="event-date">Feb 20, 2024<br>London, UK</div>
+                </div>
+
+                <div class="event-item">
+                    <div class="event-content">
+                        <span class="event-status status-past">PAST</span>
+                        <h3>DevFest 2023</h3>
+                        <p>Panel Discussion: "The Future of Web Development"</p>
+                    </div>
+                    <div class="event-dot"></div>
+                    <div class="event-date">Nov 10, 2023<br>Berlin, Germany</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background: var(--bg-alt);">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Let's work together on your next project</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <p>I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hi, feel free to reach out!</p>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <p style="margin-bottom: 0.5rem;"><strong>Email:</strong> hello@alexmorgan.dev</p>
+                        <p style="margin-bottom: 0.5rem;"><strong>Location:</strong> San Francisco, CA</p>
+                        <p><strong>Availability:</strong> Open for freelance</p>
+                    </div>
+
+                    <h4 style="margin-bottom: 1rem;">Follow Me</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="GitHub">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Dribbble">
+                            <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 24c6.627 0 12-5.373 12-12s-5.373-12-12-12-12 5.373-12 12 5.373 12 12 12zm10.01-10.679c-.348-.113-3.142-.943-6.32-.433 1.326 3.643 1.866 6.601 1.969 7.214 2.295-1.555 3.933-4.045 4.351-6.781zm-6.104 7.684c-.147-.871-.771-3.993-2.219-7.712-.022.007-.043.014-.065.021-5.852 2.04-7.949 6.104-8.143 6.494 1.764 1.377 3.993 2.203 6.421 2.203 1.369 0 2.68-.273 3.874-.771zm-11.241-2.043c.281-.479 2.246-3.713 7.785-5.976.125-.05.251-.096.376-.139-.241-.546-.501-1.092-.771-1.628-4.805 1.439-9.466 1.379-9.893 1.369-.002.118-.006.236-.006.355 0 2.256.853 4.318 2.249 5.874l.26-.855zm-2.25-7.725c.449.009 4.609.039 9.312-1.227-1.669-2.965-3.473-5.458-3.741-5.818-3.391 1.601-5.903 4.951-6.286 8.726.237-.239.493-.467.715-.681zm9.135-9.507c.287.389 2.109 2.882 3.754 5.927 3.566-1.337 5.078-3.368 5.297-3.663-2.053-1.823-4.758-2.932-7.719-2.932-.447 0-.885.035-1.312.103l-.02.565zm11.669 4.321c-.26.349-1.924 2.493-5.647 4.021.235.481.461.969.677 1.462.076.174.151.349.224.525 3.373-.427 6.725.271 7.059.349-.009-2.404-.947-4.599-2.313-6.357z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Project Inquiry">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%; justify-content: center;">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Alex Morgan. All rights reserved. | Built with passion & code</p>
+    </footer>
+
+    <!-- Admin Access Link -->
+    <a href="/admin/" class="admin-link" title="Content Management System">Admin</a>
+
+    <!-- Custom Scripts -->
+    <script src="assets/js/main.js"></script>
+<style>
+    #adminOverlay {
+        display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+        background: rgba(0,0,0,0.9); z-index: 9999; color: white; padding: 50px;
+        box-sizing: border-box; font-family: sans-serif;
+    }
+    .admin-card { background: #222; padding: 30px; border-radius: 10px; max-width: 600px; margin: auto; }
+    .close-btn { float: right; cursor: pointer; color: #ff4d4d; font-weight: bold; }
+    .admin-input { width: 100%; padding: 10px; margin: 10px 0; border-radius: 5px; border: none; }
+    .save-btn { background: #007bff; color: white; border: none; padding: 10px 20px; cursor: pointer; width: 100%; }
+</style>
+
+<div id="adminOverlay">
+    <div class="admin-card">
+        <span class="close-btn" onclick="document.getElementById('adminOverlay').style.display='none'">[CLOSE]</span>
+        <h2>Portfolio Admin Control</h2>
+        <hr>
+        <h3>Add New Project</h3>
+        <input type="text" class="admin-input" id="projTitle" placeholder="Project Title">
+        <input type="text" class="admin-input" id="projImg" placeholder="Image URL (e.g., images/work1.jpg)">
+        <button class="save-btn" onclick="alert('Project Saved! (Demo Mode)')">Update Portfolio</button>
+        <p style="font-size: 12px; margin-top: 20px; color: #888;">Deadline Mode: Changes will appear on refresh.</p>
+    </div>
+</div>
+
+<script>
+function openAdmin() {
+    let pass = prompt("Enter Admin Password:");
+    if(pass === "admin123") {
+        document.getElementById('adminOverlay').style.display = 'block';
+    } else {
+        alert("Wrong Password");
+    }
+}
+</script>
+</body>
+</html>
+
